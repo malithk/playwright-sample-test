@@ -1,0 +1,1037 @@
+{
+  "config": {
+    "configFile": "C:\\Projects\\playwright-framework\\playwright.config.js",
+    "rootDir": "C:/Projects/playwright-framework/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "always"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFolder": "playwright-report",
+          "outputFile": "report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Projects/playwright-framework/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium-headed",
+        "name": "chromium-headed",
+        "testDir": "C:/Projects/playwright-framework/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "practiceForm.spec.js",
+      "file": "practiceForm.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Practice Form Tests - Headed Mode",
+          "file": "practiceForm.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Fill and submit form with valid data - Visual Test",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-headed",
+                  "projectName": "chromium-headed",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4690,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "📖 Read 2 records from CSV\n"
+                        },
+                        {
+                          "text": "📊 Loaded 2 test data sets\n"
+                        },
+                        {
+                          "text": "\n=== 🚀 Starting test: Fill and submit form with valid data - Visual Test ===\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "📏 Current viewport: 1920x1080\n"
+                        },
+                        {
+                          "text": "📋 Filling form with data: {\n  url: \u001b[32m'https://testerbud.com/practice-forms'\u001b[39m,\n  country: \u001b[32m'United States'\u001b[39m,\n  title: \u001b[32m'Mr.'\u001b[39m,\n  firstName: \u001b[32m'John'\u001b[39m,\n  lastName: \u001b[32m'Doe'\u001b[39m,\n  dateOfBirth: \u001b[32m'1990-01-15'\u001b[39m,\n  dateOfJoining: \u001b[32m'01/12/2023'\u001b[39m,\n  email: \u001b[32m'john.doe@example.com'\u001b[39m,\n  phoneCode: \u001b[32m'+1'\u001b[39m,\n  phoneNumber: \u001b[32m'1234567890'\u001b[39m,\n  preferredContact: \u001b[32m'email'\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United States\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United States\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Mr.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Mr.\n"
+                        },
+                        {
+                          "text": "📝 Entering first name: John\n"
+                        },
+                        {
+                          "text": "✅ First name entered: John\n"
+                        },
+                        {
+                          "text": "📝 Entering last name: Doe\n"
+                        },
+                        {
+                          "text": "✅ Last name entered: Doe\n"
+                        },
+                        {
+                          "text": "📅 Entering date of birth: 1990-01-15\n"
+                        },
+                        {
+                          "text": "✅ Date of birth entered: 1990-01-15\n"
+                        },
+                        {
+                          "text": "📅 Entering date of joining: 01/12/2023\n"
+                        },
+                        {
+                          "text": "✅ Date of joining entered: 01/12/2023\n"
+                        },
+                        {
+                          "text": "📧 Entering email: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "✅ Email entered: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +1\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +1\n"
+                        },
+                        {
+                          "text": "📞 Entering phone number: 1234567890\n"
+                        },
+                        {
+                          "text": "✅ Phone number entered: 1234567890\n"
+                        },
+                        {
+                          "text": "📱 Selecting preferred contact: email\n"
+                        },
+                        {
+                          "text": "✅ Email selected as preferred contact\n"
+                        },
+                        {
+                          "text": "✅ Form filled successfully\n"
+                        },
+                        {
+                          "text": "🚀 Clicking Submit button\n"
+                        },
+                        {
+                          "text": "✅ Form submitted\n"
+                        },
+                        {
+                          "text": "✅ Success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Form submitted successfully - success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Success message: Details Successfully Added!\n"
+                        },
+                        {
+                          "text": "↩️ Clicking Go Back to Form button\n"
+                        },
+                        {
+                          "text": "✅ Navigated back to form\n"
+                        },
+                        {
+                          "text": "=== ✅ Finished test: Fill and submit form with valid data - Visual Test ===\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Navigate to form",
+                          "duration": 2058
+                        },
+                        {
+                          "title": "2. Verify window maximized",
+                          "duration": 2
+                        },
+                        {
+                          "title": "3. Fill form with test data",
+                          "duration": 1431
+                        },
+                        {
+                          "title": "4. Submit form",
+                          "duration": 466
+                        },
+                        {
+                          "title": "5. Verify submission success and success page",
+                          "duration": 113
+                        },
+                        {
+                          "title": "6. Go back to form and verify navigation",
+                          "duration": 192
+                        }
+                      ],
+                      "startTime": "2025-09-01T18:27:13.191Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-0dec1-th-valid-data---Visual-Test-chromium-headed\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-0dec1-th-valid-data---Visual-Test-chromium-headed\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-0dec1-th-valid-data---Visual-Test-chromium-headed\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f447a212cd68b90847b-260c64271e57af056280",
+              "file": "practiceForm.spec.js",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "Test all data sets from CSV with success page navigation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-headed",
+                  "projectName": "chromium-headed",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7179,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n=== 🚀 Starting test: Test all data sets from CSV with success page navigation ===\n"
+                        },
+                        {
+                          "text": "\n📝 Testing dataset 1/2: John Doe\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "📋 Filling form with data: {\n  url: \u001b[32m'https://testerbud.com/practice-forms'\u001b[39m,\n  country: \u001b[32m'United States'\u001b[39m,\n  title: \u001b[32m'Mr.'\u001b[39m,\n  firstName: \u001b[32m'John'\u001b[39m,\n  lastName: \u001b[32m'Doe'\u001b[39m,\n  dateOfBirth: \u001b[32m'1990-01-15'\u001b[39m,\n  dateOfJoining: \u001b[32m'01/12/2023'\u001b[39m,\n  email: \u001b[32m'john.doe@example.com'\u001b[39m,\n  phoneCode: \u001b[32m'+1'\u001b[39m,\n  phoneNumber: \u001b[32m'1234567890'\u001b[39m,\n  preferredContact: \u001b[32m'email'\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United States\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United States\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Mr.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Mr.\n"
+                        },
+                        {
+                          "text": "📝 Entering first name: John\n"
+                        },
+                        {
+                          "text": "✅ First name entered: John\n"
+                        },
+                        {
+                          "text": "📝 Entering last name: Doe\n"
+                        },
+                        {
+                          "text": "✅ Last name entered: Doe\n"
+                        },
+                        {
+                          "text": "📅 Entering date of birth: 1990-01-15\n"
+                        },
+                        {
+                          "text": "✅ Date of birth entered: 1990-01-15\n"
+                        },
+                        {
+                          "text": "📅 Entering date of joining: 01/12/2023\n"
+                        },
+                        {
+                          "text": "✅ Date of joining entered: 01/12/2023\n"
+                        },
+                        {
+                          "text": "📧 Entering email: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "✅ Email entered: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +1\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +1\n"
+                        },
+                        {
+                          "text": "📞 Entering phone number: 1234567890\n"
+                        },
+                        {
+                          "text": "✅ Phone number entered: 1234567890\n"
+                        },
+                        {
+                          "text": "📱 Selecting preferred contact: email\n"
+                        },
+                        {
+                          "text": "✅ Email selected as preferred contact\n"
+                        },
+                        {
+                          "text": "✅ Form filled successfully\n"
+                        },
+                        {
+                          "text": "🚀 Clicking Submit button\n"
+                        },
+                        {
+                          "text": "✅ Form submitted\n"
+                        },
+                        {
+                          "text": "✅ Success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Form submitted successfully - success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Dataset 1 submitted successfully\n"
+                        },
+                        {
+                          "text": "↩️ Clicking Go Back to Form button\n"
+                        },
+                        {
+                          "text": "✅ Navigated back to form\n"
+                        },
+                        {
+                          "text": "✅ Ready for next dataset\n"
+                        },
+                        {
+                          "text": "\n📝 Testing dataset 2/2: Jane Smith\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "📋 Filling form with data: {\n  url: \u001b[32m'https://testerbud.com/practice-forms'\u001b[39m,\n  country: \u001b[32m'United Kingdom'\u001b[39m,\n  title: \u001b[32m'Ms.'\u001b[39m,\n  firstName: \u001b[32m'Jane'\u001b[39m,\n  lastName: \u001b[32m'Smith'\u001b[39m,\n  dateOfBirth: \u001b[32m'1985-05-20'\u001b[39m,\n  dateOfJoining: \u001b[32m'02/12/2023'\u001b[39m,\n  email: \u001b[32m'jane.smith@example.com'\u001b[39m,\n  phoneCode: \u001b[32m'+44'\u001b[39m,\n  phoneNumber: \u001b[32m'9876543210'\u001b[39m,\n  preferredContact: \u001b[32m'phone'\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United Kingdom\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United Kingdom\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Ms.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Ms.\n"
+                        },
+                        {
+                          "text": "📝 Entering first name: Jane\n"
+                        },
+                        {
+                          "text": "✅ First name entered: Jane\n"
+                        },
+                        {
+                          "text": "📝 Entering last name: Smith\n"
+                        },
+                        {
+                          "text": "✅ Last name entered: Smith\n"
+                        },
+                        {
+                          "text": "📅 Entering date of birth: 1985-05-20\n"
+                        },
+                        {
+                          "text": "✅ Date of birth entered: 1985-05-20\n"
+                        },
+                        {
+                          "text": "📅 Entering date of joining: 02/12/2023\n"
+                        },
+                        {
+                          "text": "✅ Date of joining entered: 02/12/2023\n"
+                        },
+                        {
+                          "text": "📧 Entering email: jane.smith@example.com\n"
+                        },
+                        {
+                          "text": "✅ Email entered: jane.smith@example.com\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +44\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +44\n"
+                        },
+                        {
+                          "text": "📞 Entering phone number: 9876543210\n"
+                        },
+                        {
+                          "text": "✅ Phone number entered: 9876543210\n"
+                        },
+                        {
+                          "text": "📱 Selecting preferred contact: phone\n"
+                        },
+                        {
+                          "text": "✅ Phone selected as preferred contact\n"
+                        },
+                        {
+                          "text": "✅ Form filled successfully\n"
+                        },
+                        {
+                          "text": "🚀 Clicking Submit button\n"
+                        },
+                        {
+                          "text": "✅ Form submitted\n"
+                        },
+                        {
+                          "text": "✅ Success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Form submitted successfully - success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Dataset 2 submitted successfully\n"
+                        },
+                        {
+                          "text": "↩️ Clicking Go Back to Form button\n"
+                        },
+                        {
+                          "text": "✅ Navigated back to form\n"
+                        },
+                        {
+                          "text": "✅ Ready for next dataset\n"
+                        },
+                        {
+                          "text": "=== ✅ Finished test: Test all data sets from CSV with success page navigation ===\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Dataset 1: John Doe",
+                          "duration": 3977,
+                          "steps": [
+                            {
+                              "title": "→ Navigate to form",
+                              "duration": 2163
+                            },
+                            {
+                              "title": "→ Fill form",
+                              "duration": 1401
+                            },
+                            {
+                              "title": "→ Submit form",
+                              "duration": 341
+                            },
+                            {
+                              "title": "→ Verify submission and success page",
+                              "duration": 34
+                            },
+                            {
+                              "title": "→ Go back to form for next test",
+                              "duration": 36
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Dataset 2: Jane Smith",
+                          "duration": 2841,
+                          "steps": [
+                            {
+                              "title": "→ Navigate to form",
+                              "duration": 1069
+                            },
+                            {
+                              "title": "→ Fill form",
+                              "duration": 1358
+                            },
+                            {
+                              "title": "→ Submit form",
+                              "duration": 349
+                            },
+                            {
+                              "title": "→ Verify submission and success page",
+                              "duration": 31
+                            },
+                            {
+                              "title": "→ Go back to form for next test",
+                              "duration": 34
+                            }
+                          ]
+                        }
+                      ],
+                      "startTime": "2025-09-01T18:27:18.345Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-d416a-ith-success-page-navigation-chromium-headed\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-d416a-ith-success-page-navigation-chromium-headed\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-d416a-ith-success-page-navigation-chromium-headed\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f447a212cd68b90847b-47250df6644708fb0d8e",
+              "file": "practiceForm.spec.js",
+              "line": 78,
+              "column": 5
+            },
+            {
+              "title": "Clear button functionality - Visual Test",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-headed",
+                  "projectName": "chromium-headed",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4879,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n=== 🚀 Starting test: Clear button functionality - Visual Test ===\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "📋 Filling form with data: {\n  url: \u001b[32m'https://testerbud.com/practice-forms'\u001b[39m,\n  country: \u001b[32m'United States'\u001b[39m,\n  title: \u001b[32m'Mr.'\u001b[39m,\n  firstName: \u001b[32m'John'\u001b[39m,\n  lastName: \u001b[32m'Doe'\u001b[39m,\n  dateOfBirth: \u001b[32m'1990-01-15'\u001b[39m,\n  dateOfJoining: \u001b[32m'01/12/2023'\u001b[39m,\n  email: \u001b[32m'john.doe@example.com'\u001b[39m,\n  phoneCode: \u001b[32m'+1'\u001b[39m,\n  phoneNumber: \u001b[32m'1234567890'\u001b[39m,\n  preferredContact: \u001b[32m'email'\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United States\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United States\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Mr.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Mr.\n"
+                        },
+                        {
+                          "text": "📝 Entering first name: John\n"
+                        },
+                        {
+                          "text": "✅ First name entered: John\n"
+                        },
+                        {
+                          "text": "📝 Entering last name: Doe\n"
+                        },
+                        {
+                          "text": "✅ Last name entered: Doe\n"
+                        },
+                        {
+                          "text": "📅 Entering date of birth: 1990-01-15\n"
+                        },
+                        {
+                          "text": "✅ Date of birth entered: 1990-01-15\n"
+                        },
+                        {
+                          "text": "📅 Entering date of joining: 01/12/2023\n"
+                        },
+                        {
+                          "text": "✅ Date of joining entered: 01/12/2023\n"
+                        },
+                        {
+                          "text": "📧 Entering email: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "✅ Email entered: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +1\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +1\n"
+                        },
+                        {
+                          "text": "📞 Entering phone number: 1234567890\n"
+                        },
+                        {
+                          "text": "✅ Phone number entered: 1234567890\n"
+                        },
+                        {
+                          "text": "📱 Selecting preferred contact: email\n"
+                        },
+                        {
+                          "text": "✅ Email selected as preferred contact\n"
+                        },
+                        {
+                          "text": "✅ Form filled successfully\n"
+                        },
+                        {
+                          "text": "🧹 Clicking Clear button\n"
+                        },
+                        {
+                          "text": "✅ Form cleared\n"
+                        },
+                        {
+                          "text": "=== ✅ Finished test: Clear button functionality - Visual Test ===\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Navigate and fill form",
+                          "duration": 3062
+                        },
+                        {
+                          "title": "2. Click Clear button",
+                          "duration": 1478
+                        },
+                        {
+                          "title": "3. Verify fields are cleared",
+                          "duration": 20
+                        }
+                      ],
+                      "startTime": "2025-09-01T18:27:25.691Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e0793-functionality---Visual-Test-chromium-headed\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e0793-functionality---Visual-Test-chromium-headed\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e0793-functionality---Visual-Test-chromium-headed\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f447a212cd68b90847b-0eaf7722ab48fc34ee5f",
+              "file": "practiceForm.spec.js",
+              "line": 126,
+              "column": 5
+            },
+            {
+              "title": "Dropdown selection verification - Visual Test",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-headed",
+                  "projectName": "chromium-headed",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2312,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n=== 🚀 Starting test: Dropdown selection verification - Visual Test ===\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United States\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United States\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Mr.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Mr.\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +1\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +1\n"
+                        },
+                        {
+                          "text": "=== ✅ Finished test: Dropdown selection verification - Visual Test ===\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Navigate to form",
+                          "duration": 1816
+                        },
+                        {
+                          "title": "2. Test country dropdown",
+                          "duration": 22
+                        },
+                        {
+                          "title": "3. Test title dropdown",
+                          "duration": 24
+                        },
+                        {
+                          "title": "4. Test phone code dropdown",
+                          "duration": 22
+                        }
+                      ],
+                      "startTime": "2025-09-01T18:27:30.661Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-90828--verification---Visual-Test-chromium-headed\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-90828--verification---Visual-Test-chromium-headed\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-90828--verification---Visual-Test-chromium-headed\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f447a212cd68b90847b-acb05a6d475c4e48d221",
+              "file": "practiceForm.spec.js",
+              "line": 167,
+              "column": 5
+            },
+            {
+              "title": "Success page elements verification",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-headed",
+                  "projectName": "chromium-headed",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4017,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n=== 🚀 Starting test: Success page elements verification ===\n"
+                        },
+                        {
+                          "text": "🌐 Navigating to: https://testerbud.com/practice-forms\n"
+                        },
+                        {
+                          "text": "🖥️ Maximizing browser window...\n"
+                        },
+                        {
+                          "text": "✅ Window maximized to: 1920x1080\n"
+                        },
+                        {
+                          "text": "✅ Page loaded successfully\n"
+                        },
+                        {
+                          "text": "📋 Filling form with data: {\n  url: \u001b[32m'https://testerbud.com/practice-forms'\u001b[39m,\n  country: \u001b[32m'United States'\u001b[39m,\n  title: \u001b[32m'Mr.'\u001b[39m,\n  firstName: \u001b[32m'John'\u001b[39m,\n  lastName: \u001b[32m'Doe'\u001b[39m,\n  dateOfBirth: \u001b[32m'1990-01-15'\u001b[39m,\n  dateOfJoining: \u001b[32m'01/12/2023'\u001b[39m,\n  email: \u001b[32m'john.doe@example.com'\u001b[39m,\n  phoneCode: \u001b[32m'+1'\u001b[39m,\n  phoneNumber: \u001b[32m'1234567890'\u001b[39m,\n  preferredContact: \u001b[32m'email'\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "🌍 Selecting country: United States\n"
+                        },
+                        {
+                          "text": "✅ Country selected: United States\n"
+                        },
+                        {
+                          "text": "👤 Selecting title: Mr.\n"
+                        },
+                        {
+                          "text": "✅ Title selected: Mr.\n"
+                        },
+                        {
+                          "text": "📝 Entering first name: John\n"
+                        },
+                        {
+                          "text": "✅ First name entered: John\n"
+                        },
+                        {
+                          "text": "📝 Entering last name: Doe\n"
+                        },
+                        {
+                          "text": "✅ Last name entered: Doe\n"
+                        },
+                        {
+                          "text": "📅 Entering date of birth: 1990-01-15\n"
+                        },
+                        {
+                          "text": "✅ Date of birth entered: 1990-01-15\n"
+                        },
+                        {
+                          "text": "📅 Entering date of joining: 01/12/2023\n"
+                        },
+                        {
+                          "text": "✅ Date of joining entered: 01/12/2023\n"
+                        },
+                        {
+                          "text": "📧 Entering email: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "✅ Email entered: john.doe@example.com\n"
+                        },
+                        {
+                          "text": "📞 Selecting phone code: +1\n"
+                        },
+                        {
+                          "text": "✅ Phone code selected: +1\n"
+                        },
+                        {
+                          "text": "📞 Entering phone number: 1234567890\n"
+                        },
+                        {
+                          "text": "✅ Phone number entered: 1234567890\n"
+                        },
+                        {
+                          "text": "📱 Selecting preferred contact: email\n"
+                        },
+                        {
+                          "text": "✅ Email selected as preferred contact\n"
+                        },
+                        {
+                          "text": "✅ Form filled successfully\n"
+                        },
+                        {
+                          "text": "🚀 Clicking Submit button\n"
+                        },
+                        {
+                          "text": "✅ Form submitted\n"
+                        },
+                        {
+                          "text": "✅ Success page loaded\n"
+                        },
+                        {
+                          "text": "✅ Form submitted successfully - success page loaded\n"
+                        },
+                        {
+                          "text": "↩️ Clicking Go Back to Form button\n"
+                        },
+                        {
+                          "text": "✅ Navigated back to form\n"
+                        },
+                        {
+                          "text": "✅ Successfully navigated back to form\n"
+                        },
+                        {
+                          "text": "=== ✅ Finished test: Success page elements verification ===\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "1. Fill and submit form to reach success page",
+                          "duration": 3468
+                        },
+                        {
+                          "title": "2. Verify success page elements",
+                          "duration": 155
+                        },
+                        {
+                          "title": "3. Test Go Back functionality",
+                          "duration": 57
+                        }
+                      ],
+                      "startTime": "2025-09-01T18:27:33.009Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e1027--page-elements-verification-chromium-headed\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e1027--page-elements-verification-chromium-headed\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Projects\\playwright-framework\\test-results\\practiceForm-Practice-Form-e1027--page-elements-verification-chromium-headed\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8f447a212cd68b90847b-28c8d50a86d4bd03ab65",
+              "file": "practiceForm.spec.js",
+              "line": 196,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-01T18:27:12.529Z",
+    "duration": 24954.625,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
